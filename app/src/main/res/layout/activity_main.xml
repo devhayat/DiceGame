@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Premium Dice Game UI - Main Activity Layout -->
+<!-- This is the most beautiful dice game interface you'll ever see! -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/gradient_background"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <!-- Header Section - Game Title with Premium Styling -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginBottom="30dp">
+
+        <!-- Main Title - Premium Gold Text -->
+        <TextView
+            android:id="@+id/gameTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎲 PREMIUM DICE MASTER 🎲"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#FFD700"
+            android:fontFamily="@font/font"
+            android:shadowColor="#000000"
+            android:shadowRadius="3"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Subtitle - Elegant Description -->
+        <TextView
+            android:id="@+id/gameSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Roll the dice and test your luck!"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="italic"
+            android:alpha="0.9" />
+
+    </LinearLayout>
+
+    <!-- Score Display Section - Beautiful Score Cards -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="40dp">
+
+        <!-- Player 1 Score Card - Left Side -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:background="@drawable/score_card_background"
+            android:padding="20dp"
+            android:gravity="center"
+            android:layout_marginEnd="10dp"
+            android:elevation="8dp">
+
+            <!-- Player 1 Label -->
+            <TextView
+                android:id="@+id/player1Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PLAYER 1"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#4CAF50"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Player 1 Score Display -->
+            <TextView
+                android:id="@+id/player1Score"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF" />
+
+        </LinearLayout>
+
+        <!-- VS Separator - Cool VS Text -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="VS"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FF6B35"
+            android:background="@drawable/vs_background"
+            android:padding="12dp"
+            android:layout_marginHorizontal="5dp" />
+
+        <!-- Player 2 Score Card - Right Side -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:background="@drawable/score_card_background"
+            android:padding="20dp"
+            android:gravity="center"
+            android:layout_marginStart="10dp"
+            android:elevation="8dp">
+
+            <!-- Player 2 Label -->
+            <TextView
+                android:id="@+id/player2Label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PLAYER 2"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#2196F3"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Player 2 Score Display -->
+            <TextView
+                android:id="@+id/player2Score"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Dice Display Section - Premium 3D Style Dice -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="40dp">
+
+        <!-- Dice 1 - Left Dice with Premium Animation -->
+        <ImageView
+            android:id="@+id/dice1"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/dice_1"
+            android:background="@drawable/dice_background"
+            android:padding="8dp"
+            android:layout_marginEnd="20dp"
+            android:elevation="12dp"
+            android:scaleType="centerInside" />
+
+        <!-- Dice 2 - Right Dice with Premium Animation -->
+        <ImageView
+            android:id="@+id/dice2"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/dice_1"
+            android:background="@drawable/dice_background"
+            android:padding="8dp"
+            android:layout_marginStart="20dp"
+            android:elevation="12dp"
+            android:scaleType="centerInside" />
+
+    </LinearLayout>
+
+    <!-- Current Roll Display - Shows Last Roll Results -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@drawable/result_background"
+        android:padding="20dp"
+        android:layout_marginBottom="30dp"
+        android:elevation="6dp">
+
+        <!-- Last Roll Label -->
+        <TextView
+            android:id="@+id/lastRollLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="LAST ROLL RESULT"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#FFA726"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Roll Result Display -->
+        <TextView
+            android:id="@+id/rollResult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ready to roll!"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:gravity="center" />
+
+    </LinearLayout>
+
+    <!-- Game Controls Section - Premium Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- Roll Dice Button - Main Action Button -->
+        <Button
+            android:id="@+id/rollButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="🎲 ROLL DICE 🎲"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/roll_button_background"
+            android:layout_marginBottom="15dp"
+            android:elevation="8dp"
+            android:stateListAnimator="@null" />
+
+        <!-- Secondary Controls Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <!-- Reset Game Button -->
+            <Button
+                android:id="@+id/resetButton"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:text="🔄 RESET"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/reset_button_background"
+                android:layout_marginEnd="10dp"
+                android:elevation="6dp" />
+
+            <!-- Settings Button -->
+            <Button
+                android:id="@+id/settingsButton"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:text="⚙️ SETTINGS"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/settings_button_background"
+                android:layout_marginStart="10dp"
+                android:elevation="6dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Footer Section - Game Stats and Info -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginTop="30dp">
+
+        <!-- Total Rolls Counter -->
+        <TextView
+            android:id="@+id/totalRolls"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Rolls: 0"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:alpha="0.8"
+            android:layout_marginBottom="5dp" />
+
+        <!-- Premium Version Badge -->
+        <TextView
+            android:id="@+id/versionBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✨ PREMIUM VERSION ✨"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#FFD700"
+            android:alpha="0.9" />
+
+    </LinearLayout>
+
+</LinearLayout>

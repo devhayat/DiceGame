@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cool VS separator background - I made it pop! -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <gradient
+        android:startColor="#FF6B35"
+        android:endColor="#FF8F65"
+        android:angle="45" />
+    <stroke
+        android:width="3dp"
+        android:color="#FFFFFF" />
+</shape>
